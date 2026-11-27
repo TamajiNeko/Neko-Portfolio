@@ -1,6 +1,6 @@
 {
-  "name": "20261115_rajsavaliya-layout",
-  "version": "0.1.0",
+  "name": "neko-portfolio",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -9,6 +9,10 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@esotericsoftware/spine-player": "^4.2.120",
+    "@google/genai": "^3.3.0",
+    "@mlc-ai/web-llm": "^0.2.88",
+    "lucide-react": "^1.73.0",
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0"
